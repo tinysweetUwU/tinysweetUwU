@@ -1,15 +1,31 @@
-<h1 align="center">Hi, I'm tinysweet</h1>
+# Hi, I'm tinysweet
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=500&size=28&duration=3500&pause=1200&color=3BA4F5&background=00000000&center=true&vCenter=true&width=800&lines=Welcome+to+my+profile;Full-Stack+Developer;Building+things+I+want+to+exist;Learning+something+new+every+day" />
+  <em></em>
 </p>
 
 <p align="center">
-  Chán rồi thì hãy ngắm tôi. :<
+  <img src="https://count.getloli.com/@tinysweet%20counter%20%3C3?theme=booru-qualityhentais&padding=7&offset=0&align=top&scale=1.0&pixelated=1&darkmode=auto" alt="Anime Profile Views" />
 </p>
 
-## Hobby
+---
 
-- Coding
-- Watching anime
-- Being alone
+### 🖤 About Me
+
+- 💻 Passionate about coding and creating things.
+- 🎧 Enjoy watching anime.
+- 🌙 Prefer quiet moments and being alone.
+
+### ✨ Interests
+
+<p>
+  <img src="https://img.shields.io/badge/Coding-18181B?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anime-18181B?style=flat-square&logo=crunchyroll&logoColor=white" />
+  <img src="https://img.shields.io/badge/Development-18181B?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Thanks for stopping by! ♡</sub>
+</p>
