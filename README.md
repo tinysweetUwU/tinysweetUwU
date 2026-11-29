@@ -19,7 +19,7 @@
 ### ✨ Interests
 
 <p>
-  <img src="https://img.shields.io/badge/Coding-18181B?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Coding-18181B?style=flat-square&logo=visual-studio-code&logoColor=007ACC" />
   <img src="https://img.shields.io/badge/Anime-18181B?style=flat-square&logo=crunchyroll&logoColor=white" />
   <img src="https://img.shields.io/badge/Development-18181B?style=flat-square&logo=github&logoColor=white" />
 </p>
