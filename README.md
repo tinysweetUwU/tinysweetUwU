@@ -16,28 +16,14 @@
 ### ✨ Interests
 
 <p align="left">
-  <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
-    width="20"
-    height="20"
-    align="absmiddle"
-    alt="VS Code"
-  />
-  <img
-    src="https://img.shields.io/badge/Coding-18181B?style=flat-square"
-    height="20"
-    alt="Coding"
-  />
-  <img
-    src="https://img.shields.io/badge/Anime-18181B?style=flat-square&logo=crunchyroll&logoColor=white"
-    height="20"
-    alt="Anime"
-  />
-  <img
-    src="https://img.shields.io/badge/Development-18181B?style=flat-square&logo=github&logoColor=white"
-    height="20"
-    alt="Development"
-  />
+  <img src="https://code.visualstudio.com/assets/branding/code-stable-white.png"
+       width="20" height="20" align="middle" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Coding-18181B?style=flat-square"
+       height="20" align="middle" alt="Coding" />
+  <img src="https://img.shields.io/badge/Anime-18181B?style=flat-square&logo=crunchyroll&logoColor=white"
+       height="20" align="middle" alt="Anime" />
+  <img src="https://img.shields.io/badge/Development-18181B?style=flat-square&logo=github&logoColor=white"
+       height="20" align="middle" alt="Development" />
 </p>
 
 
